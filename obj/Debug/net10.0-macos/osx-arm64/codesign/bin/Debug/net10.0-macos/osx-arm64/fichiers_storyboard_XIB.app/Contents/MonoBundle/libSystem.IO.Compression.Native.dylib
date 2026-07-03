@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/marie/RiderProjects/fichiers_storyboard_XIB/fichiers_storyboard_XIB/bin/Debug/net10.0-macos/osx-arm64/fichiers_storyboard_XIB.app/Contents/MonoBundle/libSystem.IO.Compression.Native.dylib
