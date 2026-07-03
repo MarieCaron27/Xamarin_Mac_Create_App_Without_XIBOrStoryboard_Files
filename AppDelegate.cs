@@ -4,6 +4,7 @@ namespace fichiers_storyboard_XIB;
 public class AppDelegate : NSApplicationDelegate
 {
     private MainWindowController mainWindowController;
+    private NSStatusItem statusItem;
     
     public override void DidFinishLaunching (NSNotification notification)
     {
@@ -14,36 +15,27 @@ public class AppDelegate : NSApplicationDelegate
         secondWindow.MakeKeyAndOrderFront(this);
 
         // Create a Status Bar Menu
-        NSStatusBar statusBar = NSStatusBar.SystemStatusBar;
+        statusItem = NSStatusBar.SystemStatusBar.CreateStatusItem(NSStatusItemLength.Variable);
 
-        var item = statusBar.CreateStatusItem (NSStatusItemLength.Variable);
-        item.Title = "Phrases";
-        item.HighlightMode = true;
-        item.Menu = new NSMenu ("Phrases");
+        statusItem.Button.Title = "Phrases";
 
-        var address = new NSMenuItem ("Address");
-        address.Activated += (sender, e) => {
+        var menu = new NSMenu();
+
+        var address = new NSMenuItem("Address");
+        address.Activated += (sender, e) =>
+        {
             Console.WriteLine("Address Selected");
         };
-        item.Menu.AddItem (address);
+        menu.AddItem(address);
 
-        var date = new NSMenuItem ("Date");
-        date.Activated += (sender, e) => {
+        var date = new NSMenuItem("Date");
+        date.Activated += (sender, e) =>
+        {
             Console.WriteLine("Date Selected");
         };
-        item.Menu.AddItem (date);
+        menu.AddItem(date);
 
-        var greeting = new NSMenuItem ("Greeting");
-        greeting.Activated += (sender, e) => {
-            Console.WriteLine("Greetings Selected");
-        };
-        item.Menu.AddItem (greeting);
-
-        var signature = new NSMenuItem ("Signature");
-        signature.Activated += (sender, e) => {
-            Console.WriteLine("Signature Selected");
-        };
-        item.Menu.AddItem (signature);
+        statusItem.Menu = menu;
     }
 
     public override void WillTerminate(NSNotification notification)
