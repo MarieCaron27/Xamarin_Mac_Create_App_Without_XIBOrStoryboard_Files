@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fichiers_storyboard_XIB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d3380e483244b490d1eeeb65c0d6d286ba3ff76")]
 [assembly: System.Reflection.AssemblyProductAttribute("fichiers_storyboard_XIB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fichiers_storyboard_XIB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -9,6 +9,9 @@ public class AppDelegate : NSApplicationDelegate
     {
         mainWindowController = new MainWindowController ();
         mainWindowController.Window.MakeKeyAndOrderFront (this);
+        
+        var secondWindow = new SecondWindow();
+        secondWindow.MakeKeyAndOrderFront(this);
 
         // Create a Status Bar Menu
         NSStatusBar statusBar = NSStatusBar.SystemStatusBar;

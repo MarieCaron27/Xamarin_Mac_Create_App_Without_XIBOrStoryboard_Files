@@ -219,3 +219,4 @@
 /Users/marie/RiderProjects/fichiers_storyboard_XIB/fichiers_storyboard_XIB/obj/Debug/net10.0-macos/osx-arm64/fichiers_storyboard_XIB.pdb
 /Users/marie/RiderProjects/fichiers_storyboard_XIB/fichiers_storyboard_XIB/obj/Debug/net10.0-macos/osx-arm64/fichiers_storyboard_XIB.genruntimeconfig.cache
 /Users/marie/RiderProjects/fichiers_storyboard_XIB/fichiers_storyboard_XIB/obj/Debug/net10.0-macos/osx-arm64/ref/fichiers_storyboard_XIB.dll
+/Users/marie/RiderProjects/fichiers_storyboard_XIB/fichiers_storyboard_XIB/obj/Debug/net10.0-macos/osx-arm64/fichiers_storyboard_XIB.sourcelink.json
